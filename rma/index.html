@@ -1,0 +1,559 @@
+<!DOCTYPE html><html class="bg-white dark:bg-zinc-900" lang="en" data-theme="device"> <head><meta charset="UTF-8"><meta name="description" content="Project page for Context-Orchestrated Research Math Agents (RMA), ICLR 2027: persistent, context-orchestrated agents for research-level mathematics."><meta name="viewport" content="width=device-width"><meta name="referrer" content="no-referrer"><meta name="generator" content="Astro v6.3.5"><link rel="icon" type="image/svg+xml" href="/rma/favicon.svg"><meta property="og:title" content="RMA: Context-Orchestrated Research Math Agents"><meta property="og:description" content="Project page for Context-Orchestrated Research Math Agents (RMA), ICLR 2027: persistent, context-orchestrated agents for research-level mathematics."><meta property="og:type" content="website"><style>@font-face{font-family:"Noto Sans-e26573b19e8d949d";src:url("/rma/astro-assets/fonts/1d7aab50fda97bb3.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 900;font-style:italic;}@font-face{font-family:"Noto Sans-e26573b19e8d949d";src:url("/rma/astro-assets/fonts/1e5097bbf9c9d577.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 900;font-style:normal;}@font-face{font-family:"Noto Sans-e26573b19e8d949d fallback: Arial";src:local("Arial");font-display:swap;font-weight:100 900;font-style:italic;size-adjust:100.269%;ascent-override:106.6132%;descent-override:29.2214%;line-gap-override:0%;}@font-face{font-family:"Noto Sans-e26573b19e8d949d fallback: Arial";src:local("Arial");font-display:swap;font-weight:100 900;font-style:normal;size-adjust:100.269%;ascent-override:106.6132%;descent-override:29.2214%;line-gap-override:0%;}:root{--font-noto-sans:"Noto Sans-e26573b19e8d949d","Noto Sans-e26573b19e8d949d fallback: Arial",sans-serif;}</style><link rel="preload" href="/rma/astro-assets/fonts/1e5097bbf9c9d577.woff2" as="font" type="font/woff2" crossorigin><title>RMA: Context-Orchestrated Research Math Agents</title><link rel="stylesheet" href="/rma/astro-assets/index.CqhlkpOh.css"></head> <body class="prose prose-lg prose-zinc dark:prose-invert prose-a:text-blue-600 prose-a:hover:text-blue-900 prose-a:dark:text-blue-200 prose-a:dark:hover:text-blue-100 prose-a:underline prose-a:decoration-dashed prose-a:underline-offset-4 prose-a:hover:decoration-solid prose-a:font-normal prose-code:bg-zinc-200 prose-code:dark:bg-zinc-800 prose-code:text-zinc-800 prose-code:dark:text-zinc-200 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:font-medium prose-code:before:content-none prose-code:after:content-none max-w-none pt-0 pb-6 font-(family-name:--font-noto-sans)"> <nav class="topnav not-prose" aria-label="Sections"> <a class="topnav-brand" href="#top" aria-label="Back to top"> <img src="/rma/astro-assets/rma-wordmark.YBSfQThE_jCnRd.webp" alt="RMA" loading="eager" decoding="async" width="120" height="49"> </a> <div class="topnav-links"> <a href="#abstract">Abstract</a> <a href="#method">Method</a> <a href="#interactive-demo">Demo</a> <a href="#results">Results</a> <a href="#bibtex">BibTeX</a> </div> <details class="topnav-menu"> <summary aria-label="Page sections"><svg width="1em" height="1em" aria-hidden="true" data-icon="ri:menu-line">   <symbol id="ai:ri:menu-line" viewBox="0 0 24 24"><path fill="currentColor" d="M3 4h18v2H3zm0 7h18v2H3zm0 7h18v2H3z"/></symbol><use href="#ai:ri:menu-line"></use>  </svg><span>Sections</span></summary> <div class="topnav-menu-panel"> <a href="#abstract">Abstract</a> <a href="#method">Method</a> <a href="#interactive-demo">Interactive Demo</a> <a href="#results">Results</a> <a href="#bibtex">BibTeX</a> </div> </details> <a class="topnav-code" href="https://github.com/FLAIR-lab-gatech/ResearchMathAgent" aria-label="Code on GitHub"> <svg width="1em" height="1em" aria-hidden="true" data-icon="ri:github-fill">   <symbol id="ai:ri:github-fill" viewBox="0 0 24 24"><path fill="currentColor" d="M12.001 2c-5.525 0-10 4.475-10 10a9.99 9.99 0 0 0 6.837 9.488c.5.087.688-.213.688-.476c0-.237-.013-1.024-.013-1.862c-2.512.463-3.162-.612-3.362-1.175c-.113-.288-.6-1.175-1.025-1.413c-.35-.187-.85-.65-.013-.662c.788-.013 1.35.725 1.538 1.025c.9 1.512 2.337 1.087 2.912.825c.088-.65.35-1.087.638-1.337c-2.225-.25-4.55-1.113-4.55-4.938c0-1.088.387-1.987 1.025-2.687c-.1-.25-.45-1.275.1-2.65c0 0 .837-.263 2.75 1.024a9.3 9.3 0 0 1 2.5-.337c.85 0 1.7.112 2.5.337c1.913-1.3 2.75-1.024 2.75-1.024c.55 1.375.2 2.4.1 2.65c.637.7 1.025 1.587 1.025 2.687c0 3.838-2.337 4.688-4.562 4.938c.362.312.675.912.675 1.85c0 1.337-.013 2.412-.013 2.75c0 .262.188.574.688.474A10.02 10.02 0 0 0 22 12c0-5.525-4.475-10-10-10"/></symbol><use href="#ai:ri:github-fill"></use>  </svg><span>Code</span> </a> </nav> <script type="module">document.querySelectorAll(".topnav-menu a").forEach(e=>e.addEventListener("click",()=>e.closest("details")?.removeAttribute("open")));</script> <main id="top"> <header class="hero full-bleed not-prose"> <div class="hero-grid" aria-hidden="true"></div> <div class="hero-inner"> <p class="hero-eyebrow"> <span class="hero-dot" aria-hidden="true"></span>ICLR 2027 </p> <img src="/rma/astro-assets/rma-wordmark.YBSfQThE_1KbELR.webp" alt="RMA" loading="eager" fetchpriority="high" decoding="async" width="480" height="196" class="hero-wordmark"> <h1 class="hero-title">Context-Orchestrated Research Math Agents</h1> <p class="hero-tagline">An agentic framework for long-horizon, research-level proof development</p> <ul class="hero-authors"> <li> <a href="https://sjtuytc.github.io/">Zelin Zhao</a>   </li><li> <a href="https://flair.ae.gatech.edu/member/boyuan/">Bo Yuan</a>   </li><li> <a href="https://yuchen-zhu-zyc.github.io/">Yuchen Zhu</a>   </li><li> <a href="https://jaemoo-choi.github.io/">Jaemoo Choi</a>   </li><li> <a href="https://yongxin.ae.gatech.edu/">Yongxin Chen</a>   </li> </ul> <p class="hero-affil"> <span><sup></sup>Georgia Institute of Technology</span> </p> <nav class="hero-links" aria-label="Paper resources"> <a href="https://arxiv.org/abs/2605.22875" class="hero-btn is-primary"> <svg width="1em" height="1em" aria-hidden="true" data-icon="ri:file-text-line">   <symbol id="ai:ri:file-text-line" viewBox="0 0 24 24"><path fill="currentColor" d="M21 8v12.993A1 1 0 0 1 20.007 22H3.993A.993.993 0 0 1 3 21.008V2.992C3 2.455 3.449 2 4.002 2h10.995zm-2 1h-5V4H5v16h14zM8 7h3v2H8zm0 4h8v2H8zm0 4h8v2H8z"/></symbol><use href="#ai:ri:file-text-line"></use>  </svg> <span>Paper (arXiv)</span> </a><a href="https://github.com/FLAIR-lab-gatech/ResearchMathAgent" class="hero-btn is-primary"> <svg width="1em" height="1em" viewBox="0 0 24 24" aria-hidden="true" data-icon="ri:github-fill">   <use href="#ai:ri:github-fill"></use>  </svg> <span>Code</span> </a><a href="#interactive-demo" class="hero-btn"> <svg width="1em" height="1em" aria-hidden="true" data-icon="ri:play-circle-line">   <symbol id="ai:ri:play-circle-line" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m0-2a8 8 0 1 0 0-16a8 8 0 0 0 0 16M10.622 8.415l4.879 3.252a.4.4 0 0 1 0 .666l-4.88 3.252a.4.4 0 0 1-.621-.332V8.747a.4.4 0 0 1 .622-.332"/></symbol><use href="#ai:ri:play-circle-line"></use>  </svg> <span>Interactive Demo</span> </a><a href="#results" class="hero-btn"> <svg width="1em" height="1em" aria-hidden="true" data-icon="ri:bar-chart-2-line">   <symbol id="ai:ri:bar-chart-2-line" viewBox="0 0 24 24"><path fill="currentColor" d="M2 13h6v8H2zm14-5h6v13h-6zM9 3h6v18H9zM4 15v4h2v-4zm7-10v14h2V5zm7 5v9h2v-9z"/></symbol><use href="#ai:ri:bar-chart-2-line"></use>  </svg> <span>Results</span> </a><a href="#bibtex" class="hero-btn"> <svg width="1em" height="1em" aria-hidden="true" data-icon="ri:double-quotes-l">   <symbol id="ai:ri:double-quotes-l" viewBox="0 0 24 24"><path fill="currentColor" d="M4.583 17.321C3.553 16.227 3 15 3 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621c.537-.278 1.24-.375 1.929-.311c1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5a3.87 3.87 0 0 1-2.748-1.179m10 0C13.553 16.227 13 15 13 13.011c0-3.5 2.457-6.637 6.03-8.188l.893 1.378c-3.335 1.804-3.987 4.145-4.247 5.621c.537-.278 1.24-.375 1.929-.311c1.804.167 3.226 1.648 3.226 3.489a3.5 3.5 0 0 1-3.5 3.5a3.87 3.87 0 0 1-2.748-1.179"/></symbol><use href="#ai:ri:double-quotes-l"></use>  </svg> <span>BibTeX</span> </a> </nav> </div> <div class="hero-stats"> <dl> <div class="hero-stat"> <dt> <a href="#soohak-challenge-hard">SOOHAK Challenge Hard</a> </dt> <dd class="hero-stat-value">42.5%</dd> <dd class="hero-stat-detail">solve rate, independently evaluated</dd> </div><div class="hero-stat"> <dt> <a href="#first-proof-b1">First Proof B1</a> </dt> <dd class="hero-stat-value">8 / 10</dd> <dd class="hero-stat-detail">correct under blind expert review</dd> </div><div class="hero-stat"> <dt> <a href="#first-proof-b2">First Proof B2</a> </dt> <dd class="hero-stat-value">8 / 10</dd> <dd class="hero-stat-detail">passing under human-expert evaluation</dd> </div><div class="hero-stat"> <dt> <a href="#formal-conjectures-lean-4-kernel">Formal Conjectures</a> </dt> <dd class="hero-stat-value">213 / 300</dd> <dd class="hero-stat-detail">sampled Research Solved targets verified by the Lean 4 kernel</dd> </div> </dl> </div> </header>
+<div class="highlight-band full-bleed py-12"> <div class="mx-[var(--actual-inline-margin)] [&>:first-child]:mt-0 [&>:last-child]:mb-0"> <h2 id="abstract">Abstract</h2><p>Long-horizon mathematical reasoning fails less often because a model cannot produce a valid next step than because an agent fails to maintain and expose the right semantic state across many iterations. Left unmanaged, this produces research-level proofs that are locally convincing yet globally incomplete: a key lemma unproved, an assumption unchecked, a citation unsupported, or a computational claim unverified. We present Research Math Agents (RMA), an agentic framework for long-horizon proof development built around a persistent, typed research store and an orchestrator that compiles operation-specific context from that store. The Research Context Orchestrator is the central state-management layer between the persistent research store and each locally scoped proof operation: it retrieves task-relevant artifacts, compiles them into a bounded context, invokes the appropriate operation, and writes the resulting proof edits, issue updates, literature notes, plans, or evaluations back to the store. This process is designed to keep proof revisions, unresolved issues, prior attempts, literature, and evaluations available across rounds while exposing only task-relevant state to each local operation. We evaluate RMA across complementary research-level settings using independent expert evaluation, blind mathematician review, LLM-based benchmark evaluation, and Lean 4 kernel verification. RMA achieves a 42.5% solve rate on the independently evaluated SOOHAK Challenge Hard set, obtains 8 of 10 correct solutions on First Proof B1 and 8 of 10 passing solutions on B2 under human-expert evaluation, and verifies 213 of 300 sampled Research Solved targets in Formal Conjectures with the Lean 4 kernel. These results support structured state and context orchestration as useful components for long-horizon proof development, while comparisons against independently developed systems remain subject to differences in inference budgets, backbones, and evaluation protocols.</p> </div> </div>
+<h2 id="method">Method</h2>
+<p>Research-level proofs usually fail by <em>omission</em>: the text reads as finished, but a required part of the argument is still missing. Repairing such a gap needs more than another critique of the current draft. It needs the unresolved claim itself, what depends on it, what has already been tried, and which literature applies. RMA therefore treats proof development as a state-management problem and organizes it into three layers.</p>
+<figure> <div class="flex w-full justify-center **:my-0"> <picture> <source srcset="/rma/astro-assets/model.CyFB5AT3_Z1lQaL8.avif 640w, /rma/astro-assets/model.CyFB5AT3_1QlGHf.avif 750w, /rma/astro-assets/model.CyFB5AT3_22rzvw.avif 828w, /rma/astro-assets/model.CyFB5AT3_Z1RVxrf.avif 1080w, /rma/astro-assets/model.CyFB5AT3_1uMwW5.avif 1280w, /rma/astro-assets/model.CyFB5AT3_O0wNY.avif 1668w, /rma/astro-assets/model.CyFB5AT3_ZfJnKC.avif 2048w, /rma/astro-assets/model.CyFB5AT3_ZMtCsP.avif 2560w, /rma/astro-assets/model.CyFB5AT3_Z1Ks4VW.avif 3459w" type="image/avif">  <img src="/rma/astro-assets/model.CyFB5AT3_Z1Rwb5h.png" srcset="/rma/astro-assets/model.CyFB5AT3_Z1LFOBs.png 640w, /rma/astro-assets/model.CyFB5AT3_1qw2QU.png 750w, /rma/astro-assets/model.CyFB5AT3_1BBUFc.png 828w, /rma/astro-assets/model.CyFB5AT3_eTCUo.png 1080w, /rma/astro-assets/model.CyFB5AT3_Z1rxpud.png 1280w, /rma/astro-assets/model.CyFB5AT3_Z28kpCj.png 1668w, /rma/astro-assets/model.CyFB5AT3_1R6MB1.png 2048w, /rma/astro-assets/model.CyFB5AT3_ZTxIBa.png 2560w, /rma/astro-assets/model.CyFB5AT3_Z1Rwb5h.png 3459w" alt="Three-layer diagram: the research store on the left, the Research Context Orchestrator in the middle, and locally scoped research operations on the right." loading="lazy" decoding="async" sizes="(min-width: 3459px) 3459px, 100vw" data-astro-image="constrained" data-astro-image-fit="contain" data-astro-image-pos="center" width="3459" height="1613" class="rounded-lg max-h-[calc(100svh-3rem)] max-w-full w-min mx-auto "> </picture> </div> <p class="fig-original"> <a href="/rma/astro-assets/model.CyFB5AT3.png" target="_blank" rel="noopener">Open full-resolution figure</a> (3459 × 1613 px)
+</p> <figcaption class="fig-caption"> <strong>Overall diagram of RMA.</strong> (Left) The research store <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">S</mi></mrow><annotation encoding="application/x-tex">\mathcal{S}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathcal" style="margin-right:0.075em">S</span></span></span></span> maintains the persistent research state at round <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi></mrow><annotation encoding="application/x-tex">r</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em"></span><span class="mord mathnormal" style="margin-right:0.0278em">r</span></span></span></span>, including proofs, issues, prior attempts, meetings, literature, concepts, insights, and evaluations. (Middle) The Research Context Orchestrator retrieves and prioritizes relevant artifacts, compiles a bounded operation-specific observation under budget <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.0502em">B</span></span></span></span>, invokes the corresponding operation, and writes its output back to the store. (Right) Locally scoped research operations receive only the compiled observation and return structured artifacts such as proof patches, issue updates, literature notes, plans, insights, or evaluations. </figcaption> </figure>
+<p><strong>Persistent Research Store.</strong> Proof development is organized into <em>research rounds</em>; a round examines the current proof, identifies and prioritizes unresolved obligations, performs a bounded collection of research and repair operations, revises the proof, and evaluates the result. Each problem has one store <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">S</mi><mo>=</mo><mo stretchy="false">(</mo><mi mathvariant="normal">Π</mi><mo separator="true">,</mo><mi mathvariant="script">I</mi><mo separator="true">,</mo><mi mathvariant="script">M</mi><mo separator="true">,</mo><mi mathvariant="script">L</mi><mo separator="true">,</mo><mi mathvariant="script">K</mi><mo separator="true">,</mo><mi mathvariant="script">H</mi><mo separator="true">,</mo><mi mathvariant="script">E</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathcal{S}=(\Pi,\mathcal{I},\mathcal{M},\mathcal{L},\mathcal{K},\mathcal{H},\mathcal{E})</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathcal" style="margin-right:0.075em">S</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord">Π</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathcal" style="margin-right:0.0738em">I</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathcal">M</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathcal">L</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathcal" style="margin-right:0.0144em">K</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathcal" style="margin-right:0.0097em">H</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord mathcal" style="margin-right:0.0894em">E</span><span class="mclose">)</span></span></span></span>: proof artifacts and their revision history, open and resolved issues, structured meeting records, literature records (when literature grounding is enabled), mathematical concepts and background knowledge, strategic insights, and evaluation records. The store is initialized from the problem and persists across rounds; execution may stop early when the proof is judged complete or the system ceases to make measurable progress across two consecutive rounds.</p>
+<p><strong>Research Context Orchestrator.</strong> An individual LM call should not receive the entire store: context windows are bounded, and models do not reliably use all information in long inputs. The orchestrator takes a problem <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi></mrow><annotation encoding="application/x-tex">p</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em"></span><span class="mord mathnormal">p</span></span></span></span>, a round budget <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">N_R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em">N</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span></span></span></span>, a per-round issue budget <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">b</span></span></span></span>, and a per-call context budget <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.0502em">B</span></span></span></span>, and for every call compiles the operation’s instructions, its task, the current proof, the records linked to it, and the operation’s own recent outputs. <span style="font-variant: small-caps;">PrefixToBudget</span> then removes whole, addressable records in ascending priority order until the observation fits within <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">B</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.0502em">B</span></span></span></span>, so an operation never receives a lemma statement cut mid-sentence. Issues are discovered by four complementary analyses: an LM gap critic, a deterministic structural and dependency checker, a semantic completeness judge, and a fidelity analysis that asks whether the proof’s reading of the problem is the intended one rather than one that trivializes it. Each issue receives a severity (P0–P3) by its effect on proof validity, and open issues are ordered by severity, then by <em>dependency impact</em> (the number of unresolved downstream claims resting on the affected claim), both computed deterministically from a claim-dependency graph rebuilt every round. The solver repairs the first <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">b</span></span></span></span> issues one at a time with anchored patches; the next critic round re-scans the full proof, so any remaining or reintroduced defect is recorded again. Literature grounding is an optional module; meetings and coordinated revision handle strategy-level changes that local repairs cannot reach; a concept glossary standardizes terminology; and the loop terminates through <span style="font-variant: small-caps;">Solved</span> only when the semantic completeness gate passes and no open issue is correctness-critical.</p>
+<p><strong>Locally scoped operations.</strong> The critic, solver, optional literature researcher, meeting, reviser, and evaluator each receive only their compiled observation and return a typed artifact that passes a deterministic write-back gate into the corresponding component of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">S</mi></mrow><annotation encoding="application/x-tex">\mathcal{S}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathcal" style="margin-right:0.075em">S</span></span></span></span>. This common interface keeps the operations modular while their outputs accumulate into a single persistent, auditable record of proof development.</p>
+<h2 id="interactive-demo">Interactive Demo</h2>
+<p>Step through the operations of Algorithm 1 across the first two research rounds of an illustrative run on First Proof B1 problem 6: how the issue ledger evolves, what the orchestrator compiles into each session’s context, and what each operation writes back. The seven-step proof summary shown in the figure below, the constant 1/42 and the expert verdict are real, though the delivered proof’s own numbering differs; the individual records are a reconstruction, not a log. Switch to <em>Generic iterative revision</em> to compare what the matched-budget control gives each of its calls under its protocol. That control was evaluated on First Proof B2 and the held-out ablation set, not on this problem, so the comparison is one of mechanism, not of outputs.</p>
+<div class="rt not-prose" id="rt"> <div class="rt-top"> <div class="rt-problem"> <div class="rt-pt">First Proof B1, Problem 6: ε-light subsets</div> <div class="rt-pm" id="rt-sub">Spectral graph theory</div> </div> <div class="rt-seg" role="group" aria-label="System"> <button id="rt-mode-rma" aria-pressed="true">RMA</button> <button id="rt-mode-gen" aria-pressed="false">Generic iterative revision</button> </div> </div> <div class="rt-statement">
+For a graph <i>G</i> = (<i>V</i>, <i>E</i>), let <i>G<sub>S</sub></i> keep only the edges inside <i>S</i>, and let
+<i>L</i>, <i>L<sub>S</sub></i> be the Laplacians of <i>G</i>, <i>G<sub>S</sub></i>.
+    A vertex set <i>S</i> is <i>ε-light</i> if <i>εL</i> − <i>L<sub>S</sub></i> is positive semidefinite.
+    Is there a constant <i>c</i> &gt; 0 such that for every graph <i>G</i> and every <i>ε</i> ∈ (0, 1), <i>V</i> contains an
+    ε-light subset of size at least <i>cε</i>|<i>V</i>|?
+</div> <div class="rt-timeline" role="tablist" aria-label="Steps" id="rt-timeline"></div> <div class="rt-panels" id="rt-panels" aria-live="polite"></div> <p class="rt-note" id="rt-foot"></p> <h3 class="rt-h3" id="store-inspector">Research Store inspector</h3> <p class="rt-lede">The store is a set of typed, linked records rather than a transcript. Illustrative records from the walkthrough above; ids and contents are not from a run log.</p> <div class="rt-insp"> <div class="rt-side" role="tablist" aria-label="Store components" id="rt-side"></div> <div class="rt-main"> <div class="rt-path" id="rt-path"></div> <div class="rt-recs"> <div class="rt-list" id="rt-list" role="listbox" aria-label="Records"></div> <div id="rt-detail" aria-live="polite"></div> </div> </div> </div> </div>  <script>
+(function () {
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+
+  // Issue ledger snapshots. Status is "new" (opened this step), "open" or
+  // "resolved" (its patch has been applied and it has left the open set).
+  const I01 = ["p0", "I-01", "Lemma 6 (good vertex): existence asserted without proof · impact 2 (Lemma 7, Theorem 1)"];
+  const I02 = ["p2", "I-02", "Lemma 3: trace identity cited to an external reference (defect type caps at P2)"];
+  const I03 = ["p0", "I-03", "Claim 2 (reduction to connected graphs): not justified · impact 1 (Theorem 1)"];
+  const I04 = ["p3", "I-04", "Notation L_S vs. L_{G_S} (presentation)"];
+  const I05 = ["p0", "I-05", "Lemma 6: A-01 controls the leverage increase but not the barrier potential; the added vertex may break the invariant Lemma 7 needs · impact 2"];
+  const I06 = ["p2", "I-06", "Lemma 7: the parameter arithmetic added by the round-0 revision is asserted without a code-and-output block (unchecked finite claim caps at P2)"];
+  const w = (x, s) => [...x, s];
+
+  // RMA track: one step per operation of Algorithm 1, rounds 0 and 1.
+  // Each step: round, op, rev (proof pill), claim (proof state), issues,
+  // ctxFor (which session the context panel shows), keep / none / drop, out.
+  const R = [
+    { round: "Round 0", op: "Critic", short: "Critic", score: 4.5, rev: "r0",
+      claim: "First draft r0, written by the solver from the problem statement alone. It claims c = 1/42 via a greedy construction with a barrier potential and states Theorem 1, Claim 2 and Lemmas 3–7, several only sketched.",
+      issues: [w(I01, "new"), w(I03, "new"), w(I02, "new"), w(I04, "new")],
+      ctxFor: "the critic's five LM sessions: three gap-enumeration samples, a semantic completeness judge and a fidelity check. The deterministic structural checker parses the stored proof directly and makes no model call",
+      keep: [["Critic instructions", "Instr."], ["Problem statement (the two analyses whose prompts take it)", "q"], ["Current proof r0", "Π"]],
+      none: [["No linked or recent records", "the critic's query names no roots"]], drop: [],
+      out: ["Findings arrive with a defect code and, where anchored, a claim id; severity is then assigned deterministically: Theorem 1 depends on Lemma 6 and on Claim 2 transitively → P0; the external-reference code caps I-02 at P2 even though Theorem 1 depends on it; notation → P3.",
+            "Dependency impact is read off the claim graph rebuilt from r0: Lemma 6 has 2 unresolved dependents, Claim 2 has 1.",
+            "Queue Q = I-01, I-03, I-02, I-04. Severity first; dependency impact only breaks the tie inside P0 (2 beats 1).",
+            "Solver loop over Q[1:b]. b = 5 and 4 issues are open, so every issue is attempted this round."] },
+    { round: "Round 0", op: "Solver ×4", short: "Solver", score: 6.2, rev: "r0 + A-01…A-04",
+      claim: "Four solver sessions, one per issue in Q, each with its own compiled context. Shown: the session for I-01. Patch A-01 argues Lemma 6 by leverage-only averaging: Markov on the leverage sum shows more than half of the vertices outside S keep the leverage budget.",
+      issues: [w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the solver session on I-01 (the other three sessions are compiled the same way around their own issue)",
+      keep: [["Solver instructions + issue I-01", "Instr./q"], ["Current proof r0", "Π"], ["Claim-dependency record for Lemma 6 (one hop from I-01)", "ℐ"]],
+      none: [["Literature notes, concept entries, insights, earlier attempts", "none exist yet; Literature, Meeting and UpdateConcepts write them later this round"]], drop: [],
+      out: ["A-01 anchored patch: the span was found uniquely and no text outside it changed, so the gate accepts it and I-01 is marked resolved.",
+            "A-02 (reduction written out), A-03 (external citation replaced by a derivation) and A-04 (notation) pass the same gate; the open set is now empty.",
+            "The gate checks the anchor and the format, not the mathematics; discovery reruns on the new text next round.",
+            "Literature call on this round's ranked queue."] },
+    { round: "Round 0", op: "Literature", short: "Lit.", score: 6.2, rev: "r0 + A-01…A-04",
+      claim: "Same proof after the four patches. The literature researcher searches by mathematical objects, theorem dependencies, assumptions and equivalent formulations for the claims the queue names.",
+      issues: [w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the literature session",
+      keep: [["Literature instructions", "Instr."], ["Problem + top-b issues of Q", "q"], ["Current proof", "Π"], ["Attempts A-01…A-04 (each links to its issue)", "Attempts"]],
+      none: [["Own recent notes", "none yet"]], drop: [],
+      out: ["L-01: one-sided barrier potential technique (spectral sparsification), with assumptions, supported claim and limits recorded; linked to I-01.",
+            "L-02: leverage score as the trace of a projection; linked to I-02.",
+            "A note enters ℒ with its technique, assumptions, supported claims and limits filled in.",
+            "Literature runs after the solver loop, so an issue-specific solver can use a note only next round, and only if that issue is still open. The meeting can use it now."] },
+    { round: "Round 0", op: "Meeting + Revise", short: "Meet.", score: 7.4, rev: "→ r1",
+      claim: "Two sessions. Meeting: a coordinator and field-appropriate mathematician personas discuss the proof, the queue, the four attempts and L-01/L-02 and return a record, an action plan a and insights ΔH. Revise: a separate session that receives a and rewrites the proof as one coordinated update.",
+      issues: [w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the meeting session (Revise is compiled separately around the action plan a, the insights ΔH and its own recent revisions)",
+      keep: [["Meeting instructions", "Instr."], ["Problem + top-b issues of Q", "q"], ["Current proof", "Π"], ["Attempts A-01…A-04", "Attempts"], ["L-01, L-02 (linked to I-01, I-02)", "ℒ"]],
+      none: [["Concept entries and insights", "𝒦 and ℋ are still empty"], ["Own recent meeting records", "none yet"]], drop: [],
+      out: ["M-01 record and action plan a: state Claim 2 up front; carry the barrier invariant explicitly through the induction of Lemma 7.",
+            "Insight H-01 (an interlacing-families direction, exploratory) written to ℋ, linked to the issues discussed.",
+            "Revise(p, a) → r1, linked to the plan.",
+            "UpdateConcepts, evaluator, FinalizeRound, stop test."] },
+    { round: "Round 0", op: "Evaluate + stop test", short: "Eval", score: 7.4, rev: "r1",
+      claim: "r1 after the coordinated revision: Lemma 6 argued by leverage-only averaging (A-01), the reduction and the derivation in place, the barrier invariant and its parameter arithmetic threaded through Lemma 7.",
+      issues: [w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the evaluator session",
+      keep: [["Evaluator instructions", "Instr."], ["Problem + proof id", "q"], ["Current proof r1 (full, up to B)", "Π"], ["The action plan a, linked to revision r1 and carrying the meeting's conclusions", "a"]],
+      none: [["Own recent evaluations", "none yet"]], drop: [],
+      out: ["UpdateConcepts writes K-light and K-lev from r1 and ΔH, linking each entry to the claims that use the concept and to open issues naming them.",
+            "Evaluator scores answer accuracy, logical correctness, completeness and clarity into ℰ; completeness lands below the 8/10 gate.",
+            "FinalizeRound (no model call) recomputes the proved-leaf fraction by re-parsing r1 and reads open P0/P1 = 0 from the issue ledger.",
+            "Solved(π, e) is false (completeness gate); Stalled needs three rounds. CarryBest keeps r1 as the best-ranked proof; round 1 begins."] },
+    { round: "Round 1", op: "Critic", short: "Critic", score: 7.4, rev: "r1",
+      claim: "Same r1. Discovery is stateless: all analyses rerun on the current text and the claim graph is rebuilt from scratch, so a patch that did not hold returns to the queue when an analysis finds the gap again.",
+      issues: [w(I05, "new"), w(I06, "new"), w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the critic's five LM sessions, now on r1; the structural checker again parses r1 from the store",
+      keep: [["Critic instructions", "Instr."], ["Problem statement", "q"], ["Current proof r1", "Π"]],
+      none: [["No linked or recent records", "the critic's query names no roots"]], drop: [],
+      out: ["The gap critic finds that A-01's averaging bounds the leverage increase of the added vertex but never controls the barrier potential, which Lemma 7's induction requires: the good vertex is still not shown to exist.",
+            "I-01 is resolved, so it is excluded from the duplicate check: the finding is written as a new issue I-05 with a new id, P0 by the same rule (Theorem 1 depends on Lemma 6).",
+            "The structural checker flags the parameter arithmetic the round-0 revision added to Lemma 7 as a finite claim with no code-and-output block → I-06, capped at P2.",
+            "Solver on Q = I-05, I-06 (2 of b = 5)."] },
+    { round: "Round 1", op: "Solver ×2", short: "Solver", score: 8.3, rev: "r1 + A-05, A-06",
+      claim: "Shown: the session for I-05. Patch A-05 re-proves Lemma 6 by averaging: more than half of the vertices outside S keep the leverage sum small and at least half keep the barrier potential bounded, so some vertex does both.",
+      issues: [w(I05, "patched"), w(I06, "patched"), w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the solver session on I-05",
+      keep: [["Solver instructions + issue I-05, carrying the critic's diagnosis of A-01", "Instr./q"], ["Current proof r1", "Π"], ["Own recent outputs: attempts A-01…A-04", "Attempts"], ["K-lev, the concept entry written against Lemma 6, the claim I-05 concerns", "𝒦"]],
+      none: [["L-01 (barrier note)", "links to I-01, not I-05; a note reaches a solver through the issue it addresses. The barrier framing reaches this session through r1 itself, restructured around the invariant in round 0."]], drop: [],
+      out: ["A-05 anchored patch replaces the proof of Lemma 6 → I-05 marked resolved.",
+            "A-06 adds a code-and-output block for the Lemma 7 arithmetic → I-06 marked resolved.",
+            "Literature (links a fresh note L-03 to I-05), meeting, revise → r2, then evaluate."] },
+    { round: "Round 1", op: "Close-out", short: "Close", score: 8.8, rev: "r2",
+      claim: "r2, the delivered proof, in the teaser's summary: Theorem 1 (final bound) · Claim 2 (reduction) · Lemma 3 (trace formula) · Lemma 4 (quadratic form) · Lemma 5 (greedy step) · Lemma 6 (good vertex) · Lemma 7 (induction). Constant c = 1/42.",
+      issues: [w(I05, "patched"), w(I06, "patched"), w(I01, "patched"), w(I03, "patched"), w(I02, "patched"), w(I04, "patched")],
+      ctxFor: "the round-1 meeting session",
+      keep: [["Meeting instructions", "Instr."], ["Problem + top-b issues of Q (I-05, I-06)", "q"], ["Current proof", "Π"], ["Attempts A-05, A-06 (linked to I-05, I-06)", "Attempts"], ["L-03 (linked to I-05)", "ℒ"], ["Own recent meeting record M-01", "ℳ"], ["K-lev, written against Lemma 6, the claim I-05 concerns", "𝒦"]],
+      none: [["A-01…A-04, L-01, L-02", "linked to the round-0 issues I-01…I-04, one hop from other roots"], ["K-light", "written against Lemma 4 and Lemma 5, not the claims I-05 and I-06 concern"], ["H-01 (interlacing families)", "linked by M-01 to the issues it discussed, I-01…I-04"]],
+      drop: [],
+      dropWhy: "No call in this walkthrough exceeds B: selection keeps each observation small. When trimming is needed, PrefixToBudget removes whole records in the order ℋ → 𝒦 → ℒ → ℳ → ℰ → ℐ → Π until the observation fits. Across the paper's held-out runs of the RMA configurations that compile through it, the median entry context is 12.5k tokens against B = 60k, and 12 calls dropped a record, never the proof.",
+      out: ["L-03 (averaging variant of the barrier argument) linked to I-05; M-02 plan tightens the wording of Lemma 7's induction; Revise → r2.",
+            "Evaluator: completeness at or above the 8/10 gate. FinalizeRound: proved-leaf fraction 1 from the re-parse of r2; open P0/P1 = 0 from the ledger.",
+            "Solved(π, e) holds: completeness ≥ 8/10, every terminal claim proved, no open P0 or P1 issue. It is a budget rule; correctness is decided by the expert panel.",
+            "Loop stops after round 1 of N_R = 5; the delivered output is the best-ranked revision, r2, which 5 of 5 experts judged correct."] },
+  ];
+
+  // Generic Iterative Revision: what its protocol gives each call. No outputs
+  // are shown because the control was not run on this problem.
+  const GIR_SHARED = [["Web search, fetch and a code-execution sandbox, with RMA's per-call tool limits", "tools"], ["Per-call budget B = 60k tokens on the whole serialized input", "B"]];
+  const GIR_LACKS = "No call receives issue records, a dependency graph, a severity ranking, indexed attempts or literature notes, meeting records, a glossary, insights or evaluations, and there are no separate roles. Earlier critiques persist only as the two verbatim texts in the window.";
+  const G = [
+    { round: "Round 0", op: "Draft call", short: "Draft", score: 4.5,
+      sees: [["Instructions + problem", "q"], ...GIR_SHARED],
+      hist: "None: this is the first call.",
+      carry: "Returns a complete proof, which becomes the current proof." },
+    { round: "Round 1", op: "Critique call", short: "Crit.", score: 4.5,
+      sees: [["Problem", "q"], ["Current proof (full)", "proof"], ...GIR_SHARED],
+      hist: "Critiques of the two preceding rounds: none yet.",
+      carry: "Returns a list of errors and gaps, or the single line NO ISSUES, which ends the loop." },
+    { round: "Round 1", op: "Revise call", short: "Rev.", score: 5.1,
+      sees: [["Problem", "q"], ["Current proof (full)", "proof"], ["This round's critique", "critique"], ...GIR_SHARED],
+      hist: "Critiques of the two preceding rounds: none yet.",
+      carry: "Returns a complete revised proof, which replaces the current proof." },
+    { round: "Round 2", op: "Critique call", short: "Crit.", score: 5.1,
+      sees: [["Problem", "q"], ["Current proof (full)", "proof"], ["Round-1 critique, verbatim", "history"], ...GIR_SHARED],
+      hist: "Window = critiques of rounds 0–1; round 0 was a draft, so one critique.",
+      carry: "Returns a list of errors and gaps, or NO ISSUES." },
+    { round: "Round 2", op: "Revise call", short: "Rev.", score: 5.5,
+      sees: [["Problem", "q"], ["Current proof (full)", "proof"], ["This round's critique", "critique"], ["Round-1 critique, verbatim", "history"], ...GIR_SHARED],
+      hist: "Window = critique of round 1.",
+      carry: "Returns a complete revised proof, which replaces the current proof." },
+    { round: "Round k", op: "Critique + revise", short: "C+R", score: 5.6,
+      sees: [["Problem", "q"], ["Current proof (full; head and tail with an elision marker only if the input still exceeds B)", "proof"], ["This round's critique (revise call only)", "critique"], ["Critiques of rounds k−2 and k−1, verbatim", "history"], ...GIR_SHARED],
+      hist: "Window = exactly the two preceding critiques. If the input exceeds B, the older critique is dropped first, then the newer, then the proof is given as head and tail, a rare case.",
+      carry: "Rounds are not capped: the loop runs until the critique returns NO ISSUES or the per-problem budget is reached (on B2, RMA's realized spend on that problem; on the held-out set, $100 for every configuration). Output is the current proof at that point; GIR+best delivers the best round under RMA's selection rule." },
+  ];
+
+  let step = 0, mode = "rma";
+  const tl = $("#rt-timeline");
+  const steps = () => (mode === "rma" ? R : G);
+
+  function buildTimeline() {
+    const arr = steps();
+    tl.innerHTML = "";
+    tl.style.gridTemplateColumns = `repeat(${arr.length}, minmax(0, 1fr))`;
+    arr.forEach((s, i) => {
+      const b = document.createElement("button");
+      b.className = "rt-tl"; b.setAttribute("role", "tab"); b.id = "rt-tl-" + i;
+      b.innerHTML = `<span class="n">${i}</span><span class="op">${esc(s.round)}<br><b>${esc(s.op)}</b></span><span class="ops" aria-hidden="true">${esc(s.round.replace("Round ", "R"))}<br><b>${esc(s.short || s.op)}</b></span><span class="sc">${s.score.toFixed(1)}</span>`;
+      b.addEventListener("click", () => setStep(i));
+      tl.appendChild(b);
+    });
+  }
+  tl.addEventListener("keydown", (e) => {
+    const n = steps().length;
+    if (e.key === "ArrowRight") { e.preventDefault(); setStep(Math.min(n - 1, step + 1)); $("#rt-tl-" + step).focus(); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); setStep(Math.max(0, step - 1)); $("#rt-tl-" + step).focus(); }
+  });
+  const st = { new: '<span class="rt-pill new">opened</span>', open: '<span class="rt-pill open">open</span>', patched: '<span class="rt-pill patched">resolved</span>' };
+
+  function render() {
+    [...tl.children].forEach((b, i) => { b.setAttribute("aria-selected", i === step); b.tabIndex = i === step ? 0 : -1; });
+    const P = $("#rt-panels");
+    if (mode === "rma") {
+      const r = R[step];
+      $("#rt-sub").textContent = "Spectral graph theory · RMA's delivered proof: 5 of 5 experts judged it correct";
+      $("#rt-foot").textContent = "Steps are the operations of Algorithm 1 inside research rounds; this walkthrough stops after round 1 of N_R = 5 because Solved(π, e) holds. Each research operation is one agent session compiled through PrefixToBudget (the critic: five LM sessions plus a deterministic checker); InitializeStore, CarryBest, FinalizeRound and the stopping tests make no model call. A round runs one solver session per selected issue, up to b = 5. Scores are illustrative, on the paper's 0–10 judge scale.";
+      P.innerHTML = `
+      <div class="rt-panel"><div class="rt-lab"><span>Current proof state</span><span class="sub"><span class="rt-pill neutral">${esc(r.rev)}</span> <span class="rt-pill score">score ${r.score.toFixed(1)}</span> illustrative, 0–10 judge scale</span></div><div class="rt-claim">${esc(r.claim)}</div></div>
+      <div class="rt-panel"><div class="rt-lab"><span>Issue ledger ℐ</span><span class="sub">ordered by severity, then dependency impact</span></div>
+        <ul class="rt-issues">${r.issues.map((x) => `<li class="${x[3] === "patched" ? "patched" : ""}"><span class="rt-pill ${x[0]}">${x[0].toUpperCase()}</span><span class="t"><span class="rt-mono">${x[1]}</span> ${esc(x[2])}</span>${st[x[3]]}</li>`).join("")}</ul></div>
+      <div class="rt-panel"><div class="rt-lab"><span>Compiled context</span><span class="sub">B = 60k tokens</span></div>
+        <div class="rt-claim" style="font-size:0.84rem">For ${esc(r.ctxFor)}.</div>
+        <div class="rt-ctx">${r.keep.map((k) => `<div class="keep"><span>${esc(k[0])}</span><span class="rt-mono">${esc(k[1])}</span></div>`).join("")}
+        ${r.none.length ? `<div class="sep">Not retrieved (no link from this query's roots)</div>` + r.none.map((k) => `<div class="none"><span>${esc(k[0])}</span><span></span><span class="why">${esc(k[1])}</span></div>`).join("") : ""}
+        ${r.drop.length ? `<div class="sep">Dropped by PrefixToBudget (over B)</div>` + r.drop.map((k) => `<div class="drop"><span>${esc(k[0])}</span><span class="rt-mono">${esc(k[1])}</span></div>`).join("") : ""}
+        ${r.dropWhy ? `<div class="sep">PrefixToBudget</div><div class="expl">${esc(r.dropWhy)}</div>` : ""}</div></div>
+      <div class="rt-panel"><div class="rt-lab"><span>Operation output → write back</span></div>
+        <div class="rt-out">${r.out.map((o, i) => `<div>${i === r.out.length - 1 ? '<span class="k">Next</span>' : ""}${esc(o)}</div>`).join("")}</div></div>`;
+    } else {
+      const g = G[step];
+      $("#rt-sub").textContent = "Spectral graph theory · matched-budget control, mechanism view";
+      $("#rt-foot").textContent = "Steps are the calls of the Generic Iterative Revision protocol. Rounds are not capped in advance; the loop converts its dollar budget into as many critique-and-revise rounds as it pays for. Scores are illustrative, on the paper's 0–10 judge scale.";
+      P.innerHTML = `
+      <div class="rt-banner"><b>Mechanism contrast, not a run.</b> Generic Iterative Revision was evaluated on First Proof B2 (4 of 10 against RMA's 8 of 10 at matched spend) and on the held-out set (judge score 4.5 against 8.5), not on this problem; the panels show what its protocol gives each call. Because GIR replaces the whole system, the paper's controlled test of the typed store is the matched-harness memory baseline in the results above, which keeps every operation, prompt and ranking rule and swaps only the store for a summary memory.</div>
+      <div class="rt-panel"><div class="rt-lab"><span>What this call receives</span><span class="sub"><span class="rt-pill score">score ${g.score.toFixed(1)}</span> illustrative, 0–10 judge scale</span></div>
+        <div class="rt-ctx">${g.sees.map((k) => `<div class="keep"><span>${esc(k[0])}</span><span class="rt-mono">${esc(k[1])}</span></div>`).join("")}</div>
+        <div class="rt-lab" style="margin-top:4px"><span>History window</span></div><div class="rt-out"><div>${esc(g.hist)}</div></div></div>
+      <div class="rt-panel"><div class="rt-lab"><span>Output and what carries forward</span></div><div class="rt-out"><div>${esc(g.carry)}</div></div>
+        <div class="rt-lab" style="margin-top:4px"><span>Carried between rounds</span></div><div class="rt-out"><div>The current proof (each revise call's complete output replaces it) and the verbatim critiques of the two preceding rounds. Same backbone, decoding settings and tools as RMA.</div></div>
+        <div class="rt-lab" style="margin-top:4px"><span>Not part of the loop</span></div><div class="rt-out"><div style="color:var(--rt-muted)">${esc(GIR_LACKS)}</div></div></div>`;
+    }
+  }
+  function setStep(i) {
+    if (i === step) { render(); return; }
+    step = i; const P = $("#rt-panels"); P.classList.add("fading");
+    setTimeout(() => { render(); P.classList.remove("fading"); }, 120);
+  }
+  function setMode(m) {
+    mode = m; step = 0;
+    $("#rt-mode-rma").setAttribute("aria-pressed", m === "rma"); $("#rt-mode-gen").setAttribute("aria-pressed", m === "gen");
+    buildTimeline(); render();
+  }
+  $("#rt-mode-rma").addEventListener("click", () => setMode("rma"));
+  $("#rt-mode-gen").addEventListener("click", () => setMode("gen"));
+  buildTimeline(); render();
+
+  const pill = (c, t) => `<span class="rt-pill ${c}">${t}</span>`;
+  const S = {
+    Issues: [
+      { id: "I-01", title: "Lemma 6: good vertex unproved", f: [["Defect code", "unproved_lemma, anchored to Lemma 6"], ["Severity", pill("p0", "P0") + " · Theorem 1 depends on Lemma 6 transitively (rule 4)"], ["Dependency impact", "2 unresolved dependents (Lemma 7, Theorem 1), from the claim graph rebuilt each round"], ["Opened", "Round 0 · LM gap critic and structural checker"], ["Needed repair", "Exhibit a vertex t ∉ S whose addition keeps the barrier potential bounded while the leverage sum grows by at most a constant."], ["Status", pill("patched", "resolved") + " in round 0 by A-01"], ["Afterwards", "The round-1 critic found the gap again. Resolved issues are excluded from the duplicate check, so it was written as I-05 with a new id; I-01 stays resolved."], ["Links", "A-01 · L-01"]] },
+      { id: "I-02", title: "Lemma 3: external reference", f: [["Defect code", "external_reference, anchored to Lemma 3"], ["Severity", pill("p2", "P2") + " · the defect type caps a missing citation or external reference at P2 even when the conclusion depends on it"], ["Dependency impact", "3 unresolved dependents (Lemma 6, Lemma 7, Theorem 1); irrelevant to ranking, since P2 sorts after every P0"], ["Opened", "Round 0"], ["Status", pill("patched", "resolved") + " in round 0 by A-03 (citation replaced by a derivation)"], ["Links", "A-03 · L-02"]] },
+      { id: "I-03", title: "Claim 2: reduction not justified", f: [["Defect code", "missing_justification, anchored to Claim 2"], ["Severity", pill("p0", "P0") + " · Theorem 1 depends on Claim 2"], ["Dependency impact", "1 unresolved dependent (Theorem 1); ranks second among the P0 issues, below I-01's 2"], ["Opened", "Round 0"], ["Status", pill("patched", "resolved") + " in round 0 by A-02"], ["Links", "A-02 · M-01"]] },
+      { id: "I-05", title: "Lemma 6: barrier side not controlled", f: [["Defect code", "logical_gap, anchored to Lemma 6"], ["Severity", pill("p0", "P0")], ["Dependency impact", "2 (Lemma 7, Theorem 1)"], ["Opened", "Round 1 · a re-found gap gets a new id; its history reaches the solver through the proof text and RecentOutputs"], ["Needed repair", "Show that a vertex satisfying both the leverage bound and the barrier bound exists, not only one of them."], ["Status", pill("patched", "resolved") + " in round 1 by A-05"], ["Links", "A-05 · L-03"]] },
+    ],
+    Proof: [
+      { id: "r0", title: "Initial draft", f: [["Round", "0, first-draft task from InitializeStore"], ["Content", "Greedy construction with a barrier potential; constant 1/42 claimed; Lemmas 3–7 stated, several only sketched."]] },
+      { id: "r1", title: "After round-0 revision", f: [["Round", "0"], ["Change", "Four anchored patches (A-01…A-04), then the coordinated revision applying plan a from M-01"], ["Write-back gate", "Each patch: anchor matched uniquely, no text outside the span changed. Revision: non-degenerate, format check passed"], ["Ranking", "Best-ranked proof at the end of round 0, carried into round 1 by CarryBest"]] },
+      { id: "r2", title: "Delivered proof", f: [["Round", "1"], ["Structure (teaser summary; the proof's own numbering differs)", "Theorem 1 (final bound) · Claim 2 (reduction) · Lemma 3 (trace formula) · Lemma 4 (quadratic form) · Lemma 5 (greedy step) · Lemma 6 (good vertex) · Lemma 7 (induction)"], ["Constant", "1/42"], ["Expert verdict", "5 of 5 correct (problem-level, blind); every displayed step annotated correct in the step-level pass"]] },
+    ],
+    Attempts: [
+      { id: "A-01", title: "Leverage-only averaging for Lemma 6", f: [["Issue", "I-01"], ["Round", "0"], ["Argument", "Markov on the leverage sum: more than half of the vertices outside S keep the leverage budget"], ["Gate", pill("patched", "applied") + " · anchor matched uniquely"], ["Afterwards", "The round-1 critic found that this bounds the leverage increase only, leaving the barrier potential uncontrolled → I-05. The attempt reaches later solver sessions through RecentOutputs."]] },
+      { id: "A-05", title: "Averaging for both bounds, then intersect", f: [["Issue", "I-05"], ["Round", "1"], ["Argument", "More than half of the outside vertices keep the leverage budget and at least half keep the barrier bounded, so the two sets intersect"], ["Context used", "I-05, own recent outputs A-01…A-04, K-lev, and r1, already carrying the barrier invariant"], ["Gate", pill("patched", "applied") + " · anchor matched uniquely"]] },
+    ],
+    Literature: [
+      { id: "L-01", title: "Barrier potentials", f: [["Technique", "One-sided barrier potential argument from spectral sparsification"], ["Assumptions", "PSD increments; potential finite at the start"], ["Supports", "Lemma 6 (I-01)"], ["Limits", "Controls only one side of the spectrum"], ["Reached", "The round-0 meeting"]] },
+      { id: "L-02", title: "Leverage score identities", f: [["Technique", "Effective resistance ↔ leverage score; trace of the projection"], ["Supports", "Lemma 3 (I-02)"], ["Limits", "Connected graphs (see Claim 2)"]] },
+      { id: "L-03", title: "Averaging under a barrier", f: [["Technique", "Counting vertices that keep the potential bounded"], ["Supports", "Lemma 6 (I-05)"], ["Round", "1, written after the solver loop"]] },
+    ],
+    Meetings: [
+      { id: "M-01", title: "Restructure proof order", f: [["Round", "0"], ["Participants", "Coordinator · spectral graph theorist · combinatorialist (personas in one session)"], ["Action plan", "Move the reduction to connected graphs to the front, and restate the barrier invariant inside the induction of Lemma 7."], ["Insights written", "1 (H-01)"], ["Consumed by", "Revise, in the same round, through the action plan"]] },
+      { id: "M-02", title: "Tighten Lemma 7", f: [["Round", "1"], ["Action plan", "Tighten the wording of the induction step now that Lemma 6 supplies both bounds."], ["Context", "Roots I-05, I-06: reaches A-05, A-06, L-03, K-lev and its own recent record M-01"]] },
+    ],
+    Concepts: [
+      { id: "K-light", title: "ε-light set", f: [["Definition", "S ⊆ V is ε-light if εL − L<sub>S</sub> ⪰ 0."], ["Notation", "L_S is the Laplacian of G_S (edges inside S)"], ["Written by", "UpdateConcepts at the end of round 0, from r1 and ΔH; deduplicated by name"], ["Linked to", "Lemma 4, Lemma 5"]] },
+      { id: "K-lev", title: "Leverage score", f: [["Definition", "For an edge e, ℓ<sub>e</sub> = b<sub>e</sub><sup>⊤</sup>L<sup>†</sup>b<sub>e</sub>."], ["Source", "L-02"], ["Linked to", "Lemma 3 and Lemma 6"]] },
+    ],
+    Insights: [
+      { id: "H-01", title: "Interlacing families", f: [["Direction", "An interlacing-polynomial approach might improve the constant"], ["Written by", "M-01 (round 0), linked to I-01…I-04"], ["Priority", "ℋ is the first component PrefixToBudget drops"], ["Status", "Unexplored; not needed for the stated question"]] },
+    ],
+    Evaluations: [
+      { id: "E-r0", title: "Round 0 evaluation", f: [["Scores", "Answer accuracy, logical correctness, completeness, clarity (0–10 each)"], ["Completeness", "Below the 8/10 gate"], ["FinalizeRound", "Proved-leaf fraction recomputed by a structural re-parse of r1; open P0/P1 = 0 from the issue ledger"], ["Stop test", "Solved false; Stalled not yet checkable (needs three rounds)"]] },
+      { id: "E-r1", title: "Round 1 evaluation", f: [["Completeness", "At or above 8/10"], ["FinalizeRound", "Proved-leaf fraction 1 from the re-parse of r2; open P0/P1 = 0 from the ledger"], ["Stop test", "Solved(π, e) holds, so the loop stops; correctness is decided by the blind expert panel."], ["Reuse", "Evaluator scores are cached by content hash; an unchanged proof is not re-scored"]] },
+    ],
+  };
+  const side = $("#rt-side"); let comp = "Issues", rec = 0;
+  Object.keys(S).forEach((k) => {
+    const b = document.createElement("button"); b.setAttribute("role", "tab"); b.dataset.k = k;
+    b.innerHTML = `<span>${k}</span><span class="c">${S[k].length}</span>`;
+    b.addEventListener("click", () => { comp = k; rec = 0; renderInsp(); });
+    side.appendChild(b);
+  });
+  function renderInsp() {
+    [...side.children].forEach((b) => b.setAttribute("aria-selected", b.dataset.k === comp));
+    $("#rt-path").innerHTML = `<span>${esc(comp)} › <span class="rt-mono">${esc(S[comp][rec].id)}</span></span><span class="rt-pill warn">illustrative record</span>`;
+    const L = $("#rt-list");
+    L.innerHTML = S[comp].map((r, i) => `<button role="option" aria-selected="${i === rec}" data-i="${i}"><span class="rt-mono">${esc(r.id)}</span><span>${esc(r.title)}</span></button>`).join("");
+    [...L.children].forEach((b) => b.addEventListener("click", () => { rec = +b.dataset.i; renderInsp(); }));
+    const r = S[comp][rec];
+    $("#rt-detail").innerHTML = `<div class="rt-dh">${esc(r.title)}</div><dl class="rt-kv">${r.f.map((x) => `<dt>${esc(x[0])}</dt><dd>${x[1]}</dd>`).join("")}</dl>`;
+  }
+  renderInsp();
+})();
+</script>
+<h2 id="results">Results</h2>
+<p>We evaluate on four benchmarks with complementary evaluators: independent third-party expert grading (SOOHAK Challenge Hard), blind review by mathematicians (First Proof B1 and B2), the benchmark’s own LLM-judge protocol (ResearchMath), and Lean 4 kernel verification (Formal Conjectures). The default backbone is Claude Opus 4.8, except for First Proof B1, which was run earlier with Claude Opus 4.6. Sampling for SOOHAK, First Proof, and ResearchMath is fixed by their organizers, not by us.</p>
+<h3 id="soohak-challenge-hard">SOOHAK Challenge Hard</h3>
+<p>SOOHAK Challenge Hard has 40 non-public, contamination-resistant graduate and research-adjacent problems. We submitted RMA’s API endpoint, and the benchmark organizers independently ran three seeded repetitions of RMA and of every reported baseline under their official expert protocol; the solve rates below are means over those organizer-run repetitions. Seeds, execution, and grading were controlled by the organizers, so this is a third-party evaluation, protocol-matched but not compute-matched across systems.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Method</th><th style="text-align:center">Solve rate (%) ↑</th><th style="text-align:center">Runs</th></tr></thead><tbody><tr><td style="text-align:left"><strong>RMA (ours, Opus 4.8)</strong></td><td style="text-align:center"><strong>42.5</strong></td><td style="text-align:center">3</td></tr><tr><td style="text-align:left">GPT-5.5</td><td style="text-align:center">35.0</td><td style="text-align:center">3</td></tr><tr><td style="text-align:left">Gemini 3.1 Pro</td><td style="text-align:center">17.5</td><td style="text-align:center">3</td></tr><tr><td style="text-align:left">Claude Opus 4.8</td><td style="text-align:center">12.5</td><td style="text-align:center">3</td></tr><tr><td style="text-align:left">Kimi K2.7 Code</td><td style="text-align:center">7.5</td><td style="text-align:center">3</td></tr><tr><td style="text-align:left">DeepSeek-V4-Flash</td><td style="text-align:center">5.0</td><td style="text-align:center">3</td></tr></tbody> </table> </div>
+<h3 id="first-proof-b1">First Proof B1</h3>
+<p>First Proof B1 contains ten research problems contributed by expert mathematicians. Ten mathematicians, at least three per problem, grade all compared systems blind. A solution counts as correct (✓) or incorrect (×) only when its graders are unanimous; anything else is inconclusive (≈). Both RMA and its standalone Claude baseline use the Opus 4.6 backbone on this batch. Aletheia released solutions for only 6 of the 10 problems (5 unanimously correct, 1 inconclusive); the remaining 4 had no released solution (N/A).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Method</th><th style="text-align:center">✓ ↑</th><th style="text-align:center">≈</th><th style="text-align:center">× ↓</th></tr></thead><tbody><tr><td style="text-align:left"><strong>RMA (ours, Opus 4.6)</strong></td><td style="text-align:center"><strong>8</strong></td><td style="text-align:center">1</td><td style="text-align:center">1</td></tr><tr><td style="text-align:left">Aletheia</td><td style="text-align:center">5</td><td style="text-align:center">1</td><td style="text-align:center">N/A</td></tr><tr><td style="text-align:left">GPT-5.2R</td><td style="text-align:center">3</td><td style="text-align:center">4</td><td style="text-align:center">3</td></tr><tr><td style="text-align:left">Opus 4.6</td><td style="text-align:center">0</td><td style="text-align:center">1</td><td style="text-align:center">9</td></tr><tr><td style="text-align:left">GPT-DR</td><td style="text-align:center">0</td><td style="text-align:center">0</td><td style="text-align:center">10</td></tr><tr><td style="text-align:left">Gemini-DR</td><td style="text-align:center">0</td><td style="text-align:center">0</td><td style="text-align:center">10</td></tr></tbody> </table> </div>
+<p>The figure below shows problem 6, the example used in the interactive demo. Aletheia released no solution for it. GPT-5.2R derives a looser bound and exhibits minor issues, such as reference hallucinations, as identified by mathematicians (2 correct and 3 inconclusive verdicts). RMA produces a better bound than GPT-5.2R and passes the mathematician checks: 5 of 5 experts judged its solution correct. Both systems answer the same problem statement, so the constants are directly comparable and a larger constant is the stronger result.</p>
+<figure> <div class="flex w-full justify-center **:my-0"> <picture> <source srcset="/rma/astro-assets/teaser.A4bGTT2H_Z21IpTB.avif 640w, /rma/astro-assets/teaser.A4bGTT2H_Z1fM4Sd.avif 750w, /rma/astro-assets/teaser.A4bGTT2H_1JyCta.avif 828w, /rma/astro-assets/teaser.A4bGTT2H_2wSX49.avif 1080w, /rma/astro-assets/teaser.A4bGTT2H_ewbEV.avif 1280w, /rma/astro-assets/teaser.A4bGTT2H_ZyUxNu.avif 1668w, /rma/astro-assets/teaser.A4bGTT2H_CO6Su.avif 2048w, /rma/astro-assets/teaser.A4bGTT2H_kVf24.avif 2139w" type="image/avif">  <img src="/rma/astro-assets/teaser.A4bGTT2H_1P3gBP.png" srcset="/rma/astro-assets/teaser.A4bGTT2H_67Ks2.png 640w, /rma/astro-assets/teaser.A4bGTT2H_R46tq.png 750w, /rma/astro-assets/teaser.A4bGTT2H_Z1cLjX8.png 828w, /rma/astro-assets/teaser.A4bGTT2H_2pOQUO.png 1080w, /rma/astro-assets/teaser.A4bGTT2H_7s5wB.png 1280w, /rma/astro-assets/teaser.A4bGTT2H_UbsLh.png 1668w, /rma/astro-assets/teaser.A4bGTT2H_27V8tg.png 2048w, /rma/astro-assets/teaser.A4bGTT2H_1P3gBP.png 2139w" alt="Problem 6 of First Proof B1 with the reference lemmas, Aletheia's empty output, GPT-5.2R's looser 1/256 bound, and RMA's 1/42 proof with every lemma marked correct." loading="lazy" decoding="async" sizes="(min-width: 2139px) 2139px, 100vw" data-astro-image="constrained" data-astro-image-fit="contain" data-astro-image-pos="center" width="2139" height="1325" class="rounded-lg max-h-[calc(100svh-3rem)] max-w-full w-min mx-auto "> </picture> </div> <p class="fig-original"> <a href="/rma/astro-assets/teaser.A4bGTT2H.png" target="_blank" rel="noopener">Open full-resolution figure</a> (2139 × 1325 px)
+</p> <figcaption class="fig-caption"> Solution summaries for First Proof B1, problem 6 (ε-light subsets). The per-step annotations come from a separate step-level expert pass on this problem only. </figcaption> </figure>
+<h3 id="first-proof-b2">First Proof B2</h3>
+<p>B2 submissions are graded by human mathematicians as <strong>Pass</strong> (flawless or needing only minor revisions) or <strong>Fail</strong>, following the comparison set adopted by the benchmark’s authors, with total run cost reported alongside.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Method</th><th style="text-align:center">Pass ↑</th><th style="text-align:center">Fail</th><th style="text-align:center">Total cost ($)</th></tr></thead><tbody><tr><td style="text-align:left"><strong>RMA (ours, Opus 4.8)</strong></td><td style="text-align:center"><strong>8</strong></td><td style="text-align:center">2</td><td style="text-align:center">1,850</td></tr><tr><td style="text-align:left">ProofCouncil</td><td style="text-align:center">7</td><td style="text-align:center">3</td><td style="text-align:center">3,186</td></tr><tr><td style="text-align:left">UCLA Moonshot</td><td style="text-align:center">3</td><td style="text-align:center">7</td><td style="text-align:center">4,799</td></tr><tr><td style="text-align:left">ChatGPT 5.5 Pro</td><td style="text-align:center">3</td><td style="text-align:center">7</td><td style="text-align:center"><strong>117</strong></td></tr><tr><td style="text-align:left">Princeton Momus</td><td style="text-align:center">1</td><td style="text-align:center">9</td><td style="text-align:center">1,014</td></tr></tbody> </table> </div>
+<p>The headline RMA run costs $1,850, below ProofCouncil and UCLA Moonshot though substantially above ChatGPT 5.5 Pro. A separate higher-budget run realizes $3,571 while reaching the same 8 of 10 passes, so increasing spend beyond $1,850 produces no additional pass over the tested budget points.</p>
+<h3 id="formal-conjectures-lean-4-kernel">Formal Conjectures (Lean 4 kernel)</h3>
+<p>Inside the benchmark’s <em>research</em> category (excluding textbook, API-stub, and build entries) we uniformly sample 300 <em>Research Solved</em> targets with a fixed dataset-sampling seed and <strong>no AI-solvability filtering</strong>. All methods are evaluated on the same 300 target IDs under the corresponding pinned Lean 4/Mathlib environments. External web search and fetch are disabled for every reported RMA run, so the agent cannot retrieve publicly hosted target solutions; the literature module is off, and the rest of the pipeline is unchanged, with compiler errors routed back to the solver as ordinary repair issues. A candidate counts only if the generated proof term type-checks against the pinned target proposition, contains no <code>sorry</code> or <code>admit</code>, does not depend on <code>sorryAx</code> or project-local custom axioms, and does not use <code>native_decide</code> or <code>ofReduceBool</code> to bypass the obligation; <code>#print axioms</code> is run on every accepted RMA proof.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Method</th><th style="text-align:center">Setting</th><th style="text-align:center">Verified ↑</th></tr></thead><tbody><tr><td style="text-align:left"><strong>RMA (ours, Opus 4.8)</strong></td><td style="text-align:center">agentic</td><td style="text-align:center"><strong>213 / 300</strong> (71.0%)</td></tr><tr><td style="text-align:left">Seed-Prover</td><td style="text-align:center">prover</td><td style="text-align:center">193 / 300 (64.3%)</td></tr><tr><td style="text-align:left">Hilbert</td><td style="text-align:center">prover</td><td style="text-align:center">164 / 300 (54.7%)</td></tr><tr><td style="text-align:left">NanoProof</td><td style="text-align:center">prover</td><td style="text-align:center">135 / 300 (45.0%)</td></tr><tr><td style="text-align:left">Opus 4.8 direct</td><td style="text-align:center">direct</td><td style="text-align:center">121 / 300 (40.3%)</td></tr></tbody> </table> </div>
+<p>The direct-backbone result is a same-backbone reference without the research store or orchestration layer, while the specialized provers, run from their released implementations, provide contemporary cross-system comparisons. Because those systems differ in backbone and test-time inference procedure, the cross-system comparison is descriptive rather than a matched-compute control.</p>
+<h3 id="researchmath">ResearchMath</h3>
+<p>On the benchmark authors’ 90-problem sample, the benchmark’s LLM-judge protocol scores whether a trace explicitly decomposes a research-level problem into useful intermediate lemmas. This is a complementary LLM-judged measure of lemma decomposition, not comparable to the human pass counts on the held-out set below, which evaluate complete proofs on a separate subset.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Model</th><th style="text-align:center">Positive decompositions ↑</th><th style="text-align:center">Rate (%) ↑</th></tr></thead><tbody><tr><td style="text-align:left"><strong>RMA (ours, Opus 4.8)</strong></td><td style="text-align:center"><strong>5 / 90</strong></td><td style="text-align:center"><strong>5.6</strong></td></tr><tr><td style="text-align:left">Opus 4.8</td><td style="text-align:center">3 / 90</td><td style="text-align:center">3.3</td></tr><tr><td style="text-align:left">Qwen3.5-397B</td><td style="text-align:center">3 / 90</td><td style="text-align:center">3.3</td></tr><tr><td style="text-align:left">DeepSeek V4-Pro</td><td style="text-align:center">2 / 90</td><td style="text-align:center">2.2</td></tr></tbody> </table> </div>
+<h3 id="cost-scaling-and-ablations">Cost, scaling, and ablations</h3>
+<p>The studies below use 30 held-out ResearchMath problems that the benchmark annotates as solved, drawn from a pool of 1,169 such questions with a fixed seed and checked to be disjoint from every ResearchMath problem the system was ever run on. Every configuration, including Generic Iterative Revision, runs under the same hard budget of $100 per problem and is scored by a continuous 0–10 LLM judge (the mean of Claude Opus 4.8, GPT-5.2, and Gemini 3.1 Pro).</p>
+<figure> <div class="flex w-full justify-center **:my-0"> <div class="panel-grid not-prose"> <a class="panel" href="/rma/astro-assets/ablation-a.BjMJCUOu.png" target="_blank" rel="noopener" title="Open full resolution" style="--panel-scale: 83.42%"> <picture> <source srcset="/rma/astro-assets/ablation-a.BjMJCUOu_1cAVQy.avif 480w, /rma/astro-assets/ablation-a.BjMJCUOu_e7XEf.avif 720w, /rma/astro-assets/ablation-a.BjMJCUOu_ZnFUNN.avif 960w, /rma/astro-assets/ablation-a.BjMJCUOu_Z1aFgDz.avif 1122w" type="image/avif" sizes="(min-width: 860px) 50rem, 100vw">  <img src="/rma/astro-assets/ablation-a.BjMJCUOu_1ILPjb.png" srcset="/rma/astro-assets/ablation-a.BjMJCUOu_1MljzF.png 480w, /rma/astro-assets/ablation-a.BjMJCUOu_NRlnm.png 720w, /rma/astro-assets/ablation-a.BjMJCUOu_c3qTj.png 960w, /rma/astro-assets/ablation-a.BjMJCUOu_1ILPjb.png 1122w" alt="(a) Cost–performance scaling: human-judge passes on First Proof B2 versus total cost in USD (log scale) for RMA runs and the compared systems." sizes="(min-width: 860px) 50rem, 100vw" loading="lazy" decoding="async" width="1122" height="937"> </picture> </a><a class="panel" href="/rma/astro-assets/ablation-b.CzAe2zAj.png" target="_blank" rel="noopener" title="Open full resolution" style="--panel-scale: 73.61%"> <picture> <source srcset="/rma/astro-assets/ablation-b.CzAe2zAj_Z2mJbcj.avif 480w, /rma/astro-assets/ablation-b.CzAe2zAj_Z1GPbTa.avif 720w, /rma/astro-assets/ablation-b.CzAe2zAj_2nvBhs.avif 960w, /rma/astro-assets/ablation-b.CzAe2zAj_20BDGS.avif 990w" type="image/avif" sizes="(min-width: 860px) 50rem, 100vw">  <img src="/rma/astro-assets/ablation-b.CzAe2zAj_ZKkF8E.png" srcset="/rma/astro-assets/ablation-b.CzAe2zAj_Z3umdU.png 480w, /rma/astro-assets/ablation-b.CzAe2zAj_BoC4e.png 720w, /rma/astro-assets/ablation-b.CzAe2zAj_ZnqHy5.png 960w, /rma/astro-assets/ablation-b.CzAe2zAj_ZKkF8E.png 990w" alt="(b) Research-round scaling: LLM-judge score rising from 4.5 at one round to 8.5 at six rounds." sizes="(min-width: 860px) 50rem, 100vw" loading="lazy" decoding="async" width="990" height="936"> </picture> </a><a class="panel" href="/rma/astro-assets/ablation-c.DyTU-_u9.png" target="_blank" rel="noopener" title="Open full resolution" style="--panel-scale: 100.00%"> <picture> <source srcset="/rma/astro-assets/ablation-c.DyTU-_u9_1f9XIY.avif 480w, /rma/astro-assets/ablation-c.DyTU-_u9_Z1u0cft.avif 720w, /rma/astro-assets/ablation-c.DyTU-_u9_10Pv2g.avif 960w, /rma/astro-assets/ablation-c.DyTU-_u9_Z22X8C0.avif 1345w" type="image/avif" sizes="(min-width: 860px) 50rem, 100vw">  <img src="/rma/astro-assets/ablation-c.DyTU-_u9_QtXkK.png" srcset="/rma/astro-assets/ablation-c.DyTU-_u9_1OTls6.png 480w, /rma/astro-assets/ablation-c.DyTU-_u9_ZTfOwm.png 720w, /rma/astro-assets/ablation-c.DyTU-_u9_1AzRKn.png 960w, /rma/astro-assets/ablation-c.DyTU-_u9_QtXkK.png 1345w" alt="(c) Component ablation bars: LLM-judge score when each component is simplified, against the full system (8.5) and Generic Iterative Revision at matched budget." sizes="(min-width: 860px) 50rem, 100vw" loading="lazy" decoding="async" width="1345" height="921"> </picture> </a><a class="panel" href="/rma/astro-assets/ablation-d.DJ9HMBL2.png" target="_blank" rel="noopener" title="Open full resolution" style="--panel-scale: 63.42%"> <picture> <source srcset="/rma/astro-assets/ablation-d.DJ9HMBL2_Z1XDLBN.avif 480w, /rma/astro-assets/ablation-d.DJ9HMBL2_ZYwHlh.avif 720w, /rma/astro-assets/ablation-d.DJ9HMBL2_Z1XsSG2.avif 853w" type="image/avif" sizes="(min-width: 860px) 50rem, 100vw">  <img src="/rma/astro-assets/ablation-d.DJ9HMBL2_kKUhm.png" srcset="/rma/astro-assets/ablation-d.DJ9HMBL2_kA2lA.png 480w, /rma/astro-assets/ablation-d.DJ9HMBL2_1jH6C7.png 720w, /rma/astro-assets/ablation-d.DJ9HMBL2_kKUhm.png 853w" alt="(d) Mechanism design choices: graded ladders from Basic to Improved to Full for cross-round memory, context handling, and issue ordering." sizes="(min-width: 860px) 50rem, 100vw" loading="lazy" decoding="async" width="853" height="858"> </picture> </a> <p class="panel-original">
+Panels shown one per row. <a href="/rma/astro-assets/ablation.DNqZmDhF.png" target="_blank" rel="noopener">Open the original four-panel figure</a> (4400 × 962 px).
+</p> </div> </div>  <figcaption class="fig-caption"> <strong>Cost, scalability, and ablations of RMA.</strong> (a) Human-expert passes versus realized total API spend on First Proof B2; each RMA point is a separate run under a fixed budget, plotted at what it actually spent, and all systems are graded by our invited panel. (b)–(d) Continuous LLM-judge score on the held-out 30-problem ResearchMath ablation set, every configuration under the same $100-per-problem budget: (b) as the number of research rounds <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">N_R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em">N</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span></span></span></span> increases; (c) with each component reduced to its simplest functioning variant (dashed line: full system; dotted: Generic Iterative Revision at the same budget); (d) for graded design choices in memory, context handling, and issue ordering. </figcaption> </figure>
+<p><strong>Cost and scalability.</strong> Over the tested B2 budget points, the pass count reaches its maximum of 8 of 10 at the $1,850 headline run and stays there at $3,571. Reading off what a run capped at <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>R</mi></msub><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">N_R=r</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.109em">N</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em"><span style="top:-2.55em;margin-left:-0.109em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0077em">R</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.4306em"></span><span class="mord mathnormal" style="margin-right:0.0278em">r</span></span></span></span> rounds would deliver, the judge score rises from 4.5 at one round to 8.5 at six (4.5, 5.7, 6.7, 7.5, 8.1, 8.5), with per-round gains falling from 1.2 to 0.4.</p>
+<p><strong>Matched-harness memory ablation.</strong> To isolate the contribution of structured persistent memory, the RMA harness is held fixed (backbone, prompts, operations, tools, issue ranking, stopping rule, selection policy, context budget, and the $100 per-problem budget) while only the representation and retrieval of cross-round memory change: full RMA keeps typed, individually addressable records with record-level retrieval, and the summary-memory variant keeps the research state in summarized form. The LLM score is the mean and standard deviation over three repeated runs; the human column is a separate blinded mathematician Pass/Fail evaluation of one paired set of 30 outputs per configuration.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Configuration</th><th style="text-align:center">LLM score (0–10) ↑</th><th style="text-align:center">Human Pass ↑</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Full RMA</strong></td><td style="text-align:center"><strong>8.53 ± 0.15</strong></td><td style="text-align:center"><strong>25 / 30</strong></td></tr><tr><td style="text-align:left">Summary memory</td><td style="text-align:center">6.63 ± 0.15</td><td style="text-align:center">16 / 30</td></tr></tbody> </table> </div>
+<p>Among the 17 discordant problem pairs, full RMA passes in 13 cases and the summary-memory variant in 4 (two-sided exact McNemar <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.049</mn></mrow><annotation encoding="application/x-tex">p = 0.049</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">0.049</span></span></span></span>). This is the one contrast that does not rest on the LLM judge alone.</p>
+<p><strong>Broader architectural control.</strong> Generic Iterative Revision (GIR) removes the store and the orchestrator entirely and keeps the backbone, tools, and budget: each iteration is one LM call that sees only the problem, its own previous output, and a fixed window of recent iterations, and the loop runs until a call returns <code>NO ISSUES</code> or the budget is exhausted. On the held-out set it scores 4.5 under its default output selection and 5.50 ± 0.10 when given RMA’s best-proof selection rule. On First Proof B2, under the same $1,850 total budget as the headline run ($185 per problem) and the same blind Pass/Fail protocol, GIR passes 4 of 10 problems against RMA’s 8 of 10.</p>
+<p><strong>Component ablations.</strong> The largest degradations from the full score of 8.5 occur when the system loses the mechanisms that preserve and expose research state: a stateless store gives 2.6, and dumping the full state into context instead of orchestrating it gives 3.4. Disabling structured literature grounding gives 4.2, FIFO issue repair 5.4, and removing meetings and coordinated revision 6.4. Disabling one critic analysis at a time gives 5.4 (structural checker), 5.8 (semantic completeness judge), 6.1 (LM gap critic), and 6.4 (fidelity analysis); dropping the concept glossary, strategic insights, or evaluator feedback gives 6.8, 7.2, and 7.5. Generic Iterative Revision at the same budget scores 4.5, so exactly the three configurations that break persistent state, bounded context selection, or literature grounding fall below a plain critique-and-revise loop.</p>
+<p><strong>Graded design choices.</strong> Along each axis the score rises monotonically as the mechanism is strengthened:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="full-bleed overflow-auto px-6"> <table class="mx-auto w-auto"> <thead><tr><th style="text-align:left">Axis</th><th style="text-align:center">Basic</th><th style="text-align:center">Improved</th><th style="text-align:center">Full</th></tr></thead><tbody><tr><td style="text-align:left">Cross-round memory</td><td style="text-align:center">Stateless: 2.6</td><td style="text-align:center">Last round only: 4.8</td><td style="text-align:center">Full persistence: <strong>8.5</strong></td></tr><tr><td style="text-align:left">Context handling</td><td style="text-align:center">Dump entire state: 3.4</td><td style="text-align:center">Naive truncation: 5.7</td><td style="text-align:center">RMA orchestration: <strong>8.5</strong></td></tr><tr><td style="text-align:left">Issue ordering</td><td style="text-align:center">FIFO: 5.4</td><td style="text-align:center">Severity only: 7.1</td><td style="text-align:center">Severity + dependency: <strong>8.5</strong></td></tr></tbody> </table> </div>
+<p>On the memory and context ladders the step from Improved to Full (3.7 and 2.8) is larger than the step from Basic to Improved (2.2 and 2.3): keeping only the last round, or truncating the full state to fit the budget, recovers less than half of the gap. Repeated runs of the decisive configurations are consistent with the plotted ordering: full RMA 8.53 ± 0.15, severity-only ordering 7.23 ± 0.15, context dumping 3.47 ± 0.21, and the stateless variant 2.63 ± 0.25. Two interventions need qualification: context dumping changes request size and completion behavior as well as information selection, and disabling the literature operation removes structured retrieval and persistence rather than all web access, since the remaining operations keep their web tools.</p>
+<p><strong>Interpretation and scope.</strong> These ablations are mechanism-sensitivity analyses under a fixed $100-per-problem regime, not estimates of deployment-scale effect sizes or statistical rankings among nearby variants; conclusions are not drawn from small differences between single-run configurations. The central claim about structured persistent state does not rely on the LLM judge alone, since the matched-harness comparison is independently evaluated by blinded mathematicians (25 of 30 against 16 of 30 passes).</p>
+<h2 id="acknowledgments">Acknowledgments</h2><p>This work was supported by the National Science Foundation under grant 2409016. The authors acknowledge the National Artificial Intelligence Research Resource (NAIRR) Pilot and the computing resources it provided for contributing to this research. This research was supported by the National Science Foundation through the ACCESS program and AWS through the CloudBank project, which is supported by National Science Foundation grant #1925001.</p><h2 id="bibtex">BibTeX</h2>
+<div class="expressive-code"><link rel="stylesheet" href="/rma/astro-assets/ec.0wf8d.css"/><script type="module" src="/rma/astro-assets/ec.0vx5m.js"></script><figure class="frame"><figcaption class="header"></figcaption><pre data-language="bibtex" class="wrap" style="--ecMaxLine:92ch"><code><div class="ec-line" style="--ecIndent:2ch"><div class="code"><span style="--0:#F97583;--1:#BF3441">@inproceedings</span><span style="--0:#E1E4E8;--1:#24292E">{</span><span style="--0:#B392F0;--1:#6F42C1">zhao2027rma</span><span style="--0:#E1E4E8;--1:#24292E">,</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="code"><span class="indent">  </span><span style="--0:#79B8FF;--1:#005CC5">title</span><span style="--0:#E1E4E8;--1:#24292E">     = </span><span style="--0:#9ECBFF;--1:#032F62">{</span><span style="--0:#E1E4E8;--1:#24292E">{RMA}: Context-Orchestrated Research Math Agents</span><span style="--0:#9ECBFF;--1:#032F62">}</span><span style="--0:#E1E4E8;--1:#24292E">,</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="code"><span class="indent">  </span><span style="--0:#79B8FF;--1:#005CC5">author</span><span style="--0:#E1E4E8;--1:#24292E">    = </span><span style="--0:#9ECBFF;--1:#032F62">{</span><span style="--0:#E1E4E8;--1:#24292E">Zhao, Zelin and Yuan, Bo and Zhu, Yuchen and Choi, Jaemoo and Chen, Yongxin</span><span style="--0:#9ECBFF;--1:#032F62">}</span><span style="--0:#E1E4E8;--1:#24292E">,</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="code"><span class="indent">  </span><span style="--0:#79B8FF;--1:#005CC5">booktitle</span><span style="--0:#E1E4E8;--1:#24292E"> = </span><span style="--0:#9ECBFF;--1:#032F62">{</span><span style="--0:#E1E4E8;--1:#24292E">International Conference on Learning Representations (ICLR)</span><span style="--0:#9ECBFF;--1:#032F62">}</span><span style="--0:#E1E4E8;--1:#24292E">,</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="code"><span class="indent">  </span><span style="--0:#79B8FF;--1:#005CC5">year</span><span style="--0:#E1E4E8;--1:#24292E">      = </span><span style="--0:#9ECBFF;--1:#032F62">{</span><span style="--0:#E1E4E8;--1:#24292E">2027</span><span style="--0:#9ECBFF;--1:#032F62">}</span><span style="--0:#E1E4E8;--1:#24292E">,</span></div></div><div class="ec-line" style="--ecIndent:4ch"><div class="code"><span class="indent">  </span><span style="--0:#79B8FF;--1:#005CC5">url</span><span style="--0:#E1E4E8;--1:#24292E">       = </span><span style="--0:#9ECBFF;--1:#032F62">{</span><span style="--0:#E1E4E8;--1:#24292E">https://arxiv.org/abs/2605.22875</span><span style="--0:#9ECBFF;--1:#032F62">}</span></div></div><div class="ec-line" style="--ecIndent:2ch"><div class="code"><span style="--0:#E1E4E8;--1:#24292E">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="@inproceedings{zhao2027rma,  title     = {{RMA}: Context-Orchestrated Research Math Agents},  author    = {Zhao, Zelin and Yuan, Bo and Zhu, Yuchen and Choi, Jaemoo and Chen, Yongxin},  booktitle = {International Conference on Learning Representations (ICLR)},  year      = {2027},  url       = {https://arxiv.org/abs/2605.22875}}"><div></div></button></div></figure></div> </main> <footer class="mx-auto max-w-[50rem] px-6 text-center"> <p class="prose-sm text-center">
+Built with <a href="https://research-template.roman.technology" rel="nofollow">Roman Hauksson-Neill's project page template</a> </p> </footer> </body></html>
